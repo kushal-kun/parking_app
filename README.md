@@ -17,7 +17,7 @@ An application built with **Vue.js** (frontend) and **Python Flask** (backend) t
 ## Tech Stack
 - **Frontend:** Vue.js  
 - **Backend:** Flask (Python)  
-- **Database:** Configurable via `database.py`  
+- **Database:** SQLite(Configurable via `database.py`)  
 - **Task Queue:** Celery with Redis  
 
 ---
